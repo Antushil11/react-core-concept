@@ -1,0 +1,30 @@
+/****
+ * Components
+ * Jsx
+ * Props
+ * State
+ * Event
+ * 
+ * *
+ * 
+ * 
+ * *
+ * 
+ * *
+ * *1.just write a simple a fetch 
+ * *
+ * 
+ * ** 
+ * */
+
+
+// fetch("https://jsonplaceholder.typicode.com/users")
+// .then(res => res.json())
+// .then(data => console.log(data));
+
+// const loadData = async() => {
+//     const res = await fetch("https://jsonplaceholder.typicode.com/users")
+
+//     const data = res.json();
+//     return data;
+// }

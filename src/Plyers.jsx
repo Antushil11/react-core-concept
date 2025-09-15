@@ -1,18 +1,24 @@
 import { useEffect, useState } from "react"
 
-export default function Players(){
+export default function Players() {
 
-    const [Plyers,setPlyers] = useState([])
+    const [Players, setPlyers] = useState([])
 
     useEffect(() => {
-        fetch("https://jsonplaceholder.typicode.com/posts")
-        .then(res => res.json()
-        .then(data => setPlyers(data))
-    )
+        fetch("https://jsonplaceholder.typicode.com/users")
+            .then(res => res.json()
+                .then(data => setPlyers(data))
+            )
     }, [])
-    return(
+    return (
         <div className="card">
-            <h4>Plyers all:  {Plyers.length}</h4>
+            <h4>Plyers :  {Players.length}</h4>
+
+            <ol>
+                {
+                    Players.map(Player => <li>{Player.name}</li>)
+                }
+            </ol>
         </div>
     )
 }
